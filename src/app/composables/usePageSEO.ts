@@ -48,13 +48,6 @@ export function usePageSEO(page: PageMeta) {
       alt: description,
     },
     twitterCard: "summary_large_image",
-    twitterDescription: description,
-    twitterImage: {
-      url: ogURL.href,
-      width: 1200,
-      height: 630,
-      alt: description,
-    },
   });
 
   // Prerender the page's OG image alongside its HTML. The card route is now
